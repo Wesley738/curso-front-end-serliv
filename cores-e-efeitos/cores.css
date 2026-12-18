@@ -1,0 +1,160 @@
+:root {
+    --primary-color: #080a03;
+}
+
+body {
+    font-family: sans-serif;
+    /* background-image: linear-gradient(10deg, transparent 50%, blue 60%, red 65%), url(/cores-e-efeitos/imagens/tile.png), url(/cores-e-efeitos/imagens/dibakar-roy-N52Ocwjia2s-unsplash.jpg); */
+    background-image: linear-gradient(to top, #00f 60%, red), url(/cores-e-efeitos/imagens/tile.png);
+    background-attachment: fixed, scroll; /*As propriedades são aplicadas respectivamente, um para cada imagem no Background-image*/
+    background-blend-mode: color;
+}
+
+.cores {
+    width: 80%;
+    border: 8px dashed color-mix(in srgb, var(--primary-color), transparent);
+    /* border: 8px dashed color-mix(in lch, red 50%, blue 50%); */
+    margin: 20px auto;
+    padding: 26px;
+}
+
+.cores p {
+    margin: 0;
+}
+
+section {
+    counter-reset: contador;
+}
+
+.cores {
+    counter-increment: contador;
+}
+
+.cores::before {
+    content: "[ " counter(contador) " ]";
+    display: inline-block;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+.cores:nth-child(2) {
+    background-color: aqua;
+    background-clip: content-box; /*Vai determinar a área que o background vai ocupar*/
+}
+
+.cores:nth-child(3) {
+    background-color: hsl(50deg, 100%, 60%);
+    box-shadow: 10px 15px 6px hsl(50deg, 100%, 40%) inset;
+}
+
+.cores:nth-child(3):hover {
+    background-color: hsl(50deg, 100%, 20%);
+}
+
+.cores:nth-child(4) {
+    background-image: linear-gradient(70deg, blue, transparent), linear-gradient(to top, red, transparent);
+    background-clip: padding-box;
+}
+
+.cores:nth-child(5) {
+    background-image: radial-gradient(blue, red, green);
+}
+
+.cores:nth-child(6) {
+    background-image: radial-gradient(circle, blue 30%, red, green 50%);
+
+}
+
+.cores:nth-child(7) {
+    background-image: radial-gradient(circle, blue, red, green);
+    
+}
+
+.cores:nth-child(8) {
+    background-image: radial-gradient(circle at 10% 50%, blue, red 20%);
+
+}
+
+.cores:nth-child(9) {
+    background-image: radial-gradient(at 10% 50%, blue, red 20%);
+
+}
+
+.cores:nth-child(10) {
+    background-image: radial-gradient(closest-corner at 10% 50%, blue, red); /*Canto mais perto*/
+}
+
+.cores:nth-child(11) {
+    background-image: radial-gradient(farthest-corner at 10% 50%, blue, red); /*canto mais longe*/
+}
+
+.cores:nth-child(12) {
+    background-image: radial-gradient(farthest-side at 10% 50%, blue, red); /*Lado mais longe*/
+}
+
+.cores:nth-child(13) {
+    background-image: radial-gradient(farthest-side at 10% 50%, blue, red); /*lado mais longe*/
+}
+
+.cores:nth-child(14) {
+    background-image: radial-gradient(circle farthest-side at 10% 50%, blue, red); /*lado mais longe*/
+}
+
+.cores:nth-child(15) {
+    background-image: radial-gradient(circle farthest-side at 50px 20px, blue, #f007), radial-gradient(circle farthest-corner at bottom right, yellow, transparent);
+}
+
+.cores:nth-child(16) {
+    background-image: radial-gradient(at top, blue, #f007), radial-gradient(at bottom, yellow, transparent);
+}
+
+.cores:nth-child(17) {
+    background-image: conic-gradient(from 45deg, red, blue, green);
+}
+
+.cores:nth-child(18) {
+    background-image: conic-gradient(#f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
+    transition: filter 4s linear;
+    aspect-ratio: 16 / 9
+}
+
+.cores:nth-child(18):hover {
+    filter: hue-rotate(10turn);
+}
+
+.cores:nth-child(19) {
+    background-image: repeating-linear-gradient(to top right, white 0, white 5px, black 5px, black 10px);
+}
+
+.cores:nth-child(20) {
+    background-image: repeating-radial-gradient(white 0, white 10px, black 10px, black 20px);
+}
+
+.cores:nth-child(21) {
+    background-image: repeating-conic-gradient(white 0deg, white 10deg, black 10deg, black 20deg);
+}
+
+.cores:nth-child(22) {
+    background-image: 
+    repeating-conic-gradient(transparent 0deg, white 10deg, black 10deg, black 20deg), 
+    repeating-radial-gradient(red 0%, transparent, blue 20%);
+    background-attachment: fixed, scroll;
+}
+
+.cores:nth-child(23) {
+    background-image: repeating-radial-gradient(red 0%, transparent, blue 20%), repeating-linear-gradient(red, blue);
+    background-attachment: scroll, fixed;
+}
+
+.cores:nth-child(24) {
+    box-shadow: 10px 10px 6px rgba(0, 0, 0, .8);
+}
+
+.cores:nth-child(25) {
+    filter: drop-shadow(3px 3px 2px rgba(0, 0, 0, 0.8));
+}
+
+.cores:nth-child(26) {
+    background-image: linear-gradient(to top right, transparent 50%, red 50%);
+    filter: drop-shadow(3px 3px 2px rgba(0, 0, 0, 0.8));
+}

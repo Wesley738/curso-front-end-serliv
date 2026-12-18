@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio</title>
+</head>
+<body>
+    <figure> <!--Tag utilizada quero trazer mais semântico a um bloco de conteúdo, porém destacando que este conteúdo é AUTOCONTIDO, ou seja, é um conteúdo mantém sua coerência e sentido mesmo que eu o mude de lugar-->
+        <!-- <audio src="media/mozart_trompa.mp3" controls></audio> -->
+         <audio controls> <!-- Posso colocar os atributos "autoplay" (iniciar automativamente) e "loop" (reiniciar automaticamente)-->
+            <source src="media/mozart_trompa.mp3" type="audio/mp3"> <!--mimetype-->
+            <source src="media/mozart_trompa.ogg" type="audio/ogg">
+            <p>O seu browser não suporta o recurso de áudio</p> <!-- Fallback: texto alternativo, usado quando o áudio não funciona-->
+         </audio>
+         <figcaption>NARRAÇÃODE ALGO</figcaption>
+    </figure>
+</body>
+</html>

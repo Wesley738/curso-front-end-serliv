@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício #01</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: black;
+            color: white;
+        }
+
+        div {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        
+        p {
+            background-color: darkslategrey;
+            padding: .5rem;
+            margin-bottom: 1rem;
+            max-width: 400px;
+            /* font-size: 16px; */
+        }
+
+        @media screen and (max-width: 53.75em) { /*Dividir por 16px (valor padrão de font-size) encontra-se o valor de em*/
+            div {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Titulo Principal</h1>
+    <h2>Titulo Secundário</h2>
+    <div>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita dignissimos vero praesentium officia eaque eligendi, suscipit nihil perspiciatis neque, minus distinctio quidem dolorem labore et quo repellat inventore esse veniam!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt, cupiditate quasi ducimus blanditiis alias maiores soluta nam, aut odio placeat molestias illum qui architecto at eius similique enim veritatis libero?</p>
+    </div>
+</body>
+</html>

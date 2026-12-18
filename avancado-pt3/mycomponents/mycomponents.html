@@ -5,7 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Components</title>
     <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="assets/demo-files/demo.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/fontawesome-free-7.3.1-web/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/fontawesome-free-7.3.1-web/css/brands.css">
+    <link rel="stylesheet" href="assets/icomoon-svg/style.css">
+    <style>
+        .link-icon {
+            display: inline-block;
+            margin-right: 3rem;
+            transition: color .3s;
+            text-decoration: none;
+            font-style: normal;
+        }
+
+        .link-icon svg {
+            width: 4rem;
+            height: 4rem;
+            fill: currentColor;
+            vertical-align: middle;
+            display: inline-block;
+            margin-right: 1rem; 
+        }
+
+        .link-icon:hover {
+            color: var(--primary-color);
+        }
+    </style>
 </head>
 <body>
     <header class="main-header">
@@ -34,12 +60,39 @@
         <address>
             <h3>Vem conhecer nossas redes sociais</h3>
             <p>
-                <a href="#">Youtube</a>
-                <a href="#">Instagram</a>
-                <a href="#">Twitter</a>
-                <a href="#">LinkedIn</a>
+                <a href="#" class="link-icon">
+                    <svg class="icon">
+                        <use xlink:href="assets/icomoon-svg/symbol-defs.svg#icon-play"></use>
+                    </svg>Youtube
+                </a>
+                <a href="#" class="link-icon">
+                    <svg class="icon">
+                        <use xlink:href="assets/icomoon-svg/symbol-defs.svg#icon-instagram"></use>
+                    </svg>Instagram
+                </a>
+                <a href="#" class="link-icon">
+                    <svg class="icon">
+                        <use xlink:href="assets/icomoon-svg/symbol-defs.svg#icon-twitter"></use>
+                    </svg>Twitter
+                </a>
+                <a href="#" class="link-icon">
+                    <svg class="icon">
+                        <use xlink:href="assets/icomoon-svg/symbol-defs.svg#icon-linkedin2"></use>
+                    </svg>LinkedIn
+                </a>
             </p>
         </address>
+        <!-- <svg width="200" height="250" viewBox="0 0 1239 875" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1230 107.5C1230 107.5 1248 712 1230 750.5C1212 789 1242 821 1096.5 857.5C951 894 164.5 857.5 164.5 857.5L0.5 714V146L178.5 0.5H1080.5L1230 107.5Z" fill="#993838" stroke="black"/>
+<path d="M674.206 665.5C802.557 738.121 1001.71 477.5 1001.71 477.5L674.206 283.5C674.206 283.5 544.368 592.038 674.206 665.5Z" stroke="black" class="svg-teste"/>
+</svg> -->
+
+    <!-- <p>ícone usando FONT-AWESOME V7 <i class="fa-brands fa-x-twitter"></i></p>
+    <p>aqui está um ícone svg externo do iconmoon
+        <svg class="icon">
+            <use xlink:href="assets/icomoon-svg/symbol-defs.svg#icon-twitter"></use>
+        </svg>
+    </p> -->
     </main>
 </body>
 </html>
